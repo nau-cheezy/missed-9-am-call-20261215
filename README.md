@@ -6,16 +6,16 @@
 
 A one-line excuse for missing the 9 am call, entered in
 make.fun's "Missed the 9 AM Call? Best One-Line Excuse Wins"
-bounty, worth $2 in USDC. The excuse stays small and checkable:
-last week's meeting link, clicked at 9:00 sharp, then a wait
-alone in the empty room. Nobody else is blamed, and the closing
-image — a surprise party nobody showed up for — turns being on
-time in the wrong place into the embarrassing part.
+bounty, worth $2 in USDC. The excuse stays small and domestic:
+the alarm filed for divorce that morning and took the snooze
+button with it, leaving nobody to wake the sleeper. Nobody else
+is blamed, and the legal image turns a dead alarm into the
+embarrassing part.
 
 ## The entry
 
-See `entry.txt`: 130 of 280 characters, a single line that opens
-with the apology and ends on the empty room.
+See `entry.txt`: 106 of 280 characters, a single line that opens
+with the apology and ends on the snooze button.
 
 ## Running it
 

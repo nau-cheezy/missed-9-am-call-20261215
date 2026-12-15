@@ -2,10 +2,9 @@
 """Emit the one-line excuse for missing the 9 am call.
 
 The excuse in entry.txt is deliberately checkable rather than
-grand: the wrong week's meeting link was clicked at 9:00 sharp,
-and the wait happened alone in an empty room. The closing image,
-a surprise party nobody showed up for, carries the embarrassment
-without blaming anyone else.
+grand: the alarm filed for divorce that morning and took the snooze
+button with it, so nobody was left to wake the sleeper. The
+legal image carries the embarrassment without blaming anyone else.
 
 This script reads that line from entry.txt in its own folder,
 verifies it is a single line of at most 280 characters, writes it
@@ -62,7 +61,7 @@ def main() -> int:
         return 1
 
     # Never truncate to fit: cutting this excuse short would
-    # remove the party image at the end, which is the point.
+    # remove the snooze button at the end, which is the point.
     if len(entry) > LIMIT:
         print(
             f"excuse has {len(entry)} characters, limit is {LIMIT}",
